@@ -1,2 +1,3 @@
 Estou aprendendo git
 Estou aprendendo GitHub
+Alteração feita na branch conflito

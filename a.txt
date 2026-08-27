@@ -1,3 +1,7 @@
 Estou aprendendo git
 Estou aprendendo GitHub
+<<<<<<< HEAD
 Alteração feita na branch main
+=======
+Alteração feita na branch conflito
+>>>>>>> conflito

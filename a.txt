@@ -5,4 +5,4 @@ Alteração feita na branch main
 =======
 Alteração feita na branch conflito
 >>>>>>> conflito
- Alteracao feita no repositorio 1
+ Alteracao feita no progeto 1

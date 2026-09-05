@@ -1,4 +1,4 @@
-Estou aprendendo git
+Estou praticando git
 Estou aprendendo GitHub
 <<<<<<< HEAD
 Alteração feita na branch main
